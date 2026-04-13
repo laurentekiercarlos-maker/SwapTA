@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/et_search"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/search_hint"
+        android:padding="12dp"
+        android:background="@drawable/edit_text_border"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:drawablePadding="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/categories"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Placeholder for categories -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="16dp">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <!-- Mock category buttons -->
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Electronics" android:layout_marginEnd="8dp" style="?attr/materialButtonOutlinedStyle"/>
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fashion" android:layout_marginEnd="8dp" style="?attr/materialButtonOutlinedStyle"/>
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:layout_marginEnd="8dp" style="?attr/materialButtonOutlinedStyle"/>
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Books" style="?attr/materialButtonOutlinedStyle"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/recent_listings"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_browse_items"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>
